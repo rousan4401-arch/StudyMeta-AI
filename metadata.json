@@ -1,0 +1,8 @@
+{
+  "name": "StudyMate AI",
+  "description": "Study smarter. Learn faster. An AI-powered student learning platform for tutoring, PDF Q&A, smart notes, quizzes, flashcards, and study planning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
