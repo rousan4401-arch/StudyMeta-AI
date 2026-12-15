@@ -12,7 +12,7 @@ import {
   runQuizInteraction,
   runSmartNotesInteraction,
   runTutorInteraction,
-} from './src/server/geminiService';
+} from './src/server/geminiService.ts';
 
 dotenv.config();
 

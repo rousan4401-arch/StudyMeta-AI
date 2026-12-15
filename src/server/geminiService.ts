@@ -6,7 +6,7 @@ import type {
   SummaryLength,
   TutorLanguage,
   TutorMode,
-} from '../types/study';
+} from '../types/study.ts';
 import {
   computeBackoffDelayMs,
   isRetryableAiError,
@@ -18,12 +18,14 @@ import {
   validatePdfQaPayload,
   validateQuizPayload,
   validateTutorPayload,
-  type ValidatedFlashcardsPayload,
-  type ValidatedNotePayload,
-  type ValidatedPdfQaPayload,
-  type ValidatedQuizPayload,
-  type ValidatedTutorPayload,
-} from '../utils/aiHelpers';
+} from '../utils/aiHelpers.ts';
+import type {
+  ValidatedFlashcardsPayload,
+  ValidatedNotePayload,
+  ValidatedPdfQaPayload,
+  ValidatedQuizPayload,
+  ValidatedTutorPayload,
+} from '../utils/aiHelpers.ts';
 
 export const GEMINI_MODEL = 'gemini-4-hydrogen';
 
